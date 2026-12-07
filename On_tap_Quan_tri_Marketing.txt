@@ -1,4 +1,226 @@
-﻿QUẢN TRỊ MARKETING - LÝ THUYẾT VÀ TRẮC NGHIỆM
+### Chương 1. Tổng quan về Marketing — Marketing là gì?
+I. Khái quát chung
+- Need: Nhu cầu tự nhiên của con người.
+- Want: Mong muốn một sản phẩm cụ thể.
+- Demand: Mong muốn có khả năng thanh toán.
+- 4P: Sản phẩm, giá, phân phối, xúc tiến.
+- 4C: Giải pháp, chi phí, tiện lợi, truyền thông.
+- Giá trị khách hàng: Lợi ích khách hàng nhận được.
+- Sự thỏa mãn: So sánh kết quả nhận được với kỳ vọng.
+
+II. 5 quan điểm Marketing
+- Sản xuất: Hàng nhiều, giá rẻ.
+- Sản phẩm: Chất lượng, tính năng tốt.
+- Bán hàng: Thúc đẩy khách mua.
+- Marketing hiện đại: Thỏa mãn nhu cầu khách hàng.
+- Marketing xã hội: Cân bằng lợi ích DN, KH và xã hội.
+
+III. Quản trị Marketing
+- Lập kế hoạch, tổ chức, thực hiện và kiểm tra.
+- Quản trị dựa trên nguồn lực của doanh nghiệp.
+- Nhiệm vụ của giám đốc Marketing (CMO).
+
+### Chương 2. Phát triển kế hoạch và chiến lược
+I. Bản chất lập kế hoạch
+\- Xác định mục tiêu, định hướng phát triển doanh nghiệp.
+
+II. Quy trình lập kế hoạch chiến lược
+- SBU: Đơn vị kinh doanh chiến lược.
+- BCG: Đánh giá SBU theo thị phần tương đối và tốc độ tăng trưởng thị trường (ngôi sao, bò sữa, dấu hỏi, con chó).
+- GE: Đánh giá sức hấp dẫn thị trường và sức mạnh cạnh tranh.
+- Ansoff: 4 chiến lược tăng trưởng:
+| Chiến lược            | Sản phẩm | Thị trường |
+| --------------------- | -------- | ---------- |
+| Thâm nhập             | Cũ       | Cũ         |
+| Phát triển thị trường | Cũ       | Mới        |
+| Phát triển sản phẩm   | Mới      | Cũ         |
+| Đa dạng hóa           | Mới      | Mới        |
+
+III. Lập kế hoạch Marketing
+\- Phân tích cơ hội, chọn thị trường, xây dựng chiến lược, triển khai và kiểm tra.
+### Bổ sung. Nghiên cứu và thông tin Marketing
+- Dữ liệu sơ cấp: Thu thập mới để phục vụ nghiên cứu.
+- Dữ liệu thứ cấp: Dữ liệu đã có sẵn.
+- Nghiên cứu tại bàn: Thu thập thông tin từ tài liệu có sẵn.
+- Nghiên cứu hiện trường: Phỏng vấn, khảo sát trực tiếp...
+- Thử nghiệm: Kiểm tra quan hệ nguyên nhân – kết quả.
+- Quan sát: Theo dõi hành vi thực tế.
+
+### Chương 3. Môi trường Marketing — Doanh nghiệp chịu tác động bởi gì?
+I. Khái quát môi trường
+\- SWOT: Điểm mạnh, điểm yếu (bên trong); cơ hội, thách thức (bên ngoài).
+
+II. Môi trường vĩ mô
+- Nhân khẩu: Dân số, tuổi tác, giới tính.
+- Kinh tế: Thu nhập, sức mua, lạm phát.
+- Tự nhiên: Khí hậu, tài nguyên.
+- Công nghệ: Kỹ thuật, đổi mới.
+- Văn hóa: Phong tục, tín ngưỡng.
+- Chính trị, pháp luật: Chính sách, quy định.
+
+III. Môi trường vi mô
+\- Doanh nghiệp, khách hàng, đối thủ, nhà cung ứng, trung gian và công chúng.
+
+### Chương 4. Phân tích đối thủ cạnh tranh
+I. Quan điểm về cạnh tranh
+- Độc quyền: Một doanh nghiệp chi phối thị trường.
+- Độc quyền nhóm: Một số ít doanh nghiệp chi phối.
+- Cạnh tranh hoàn hảo: Nhiều doanh nghiệp, sản phẩm đồng nhất.
+- Cạnh tranh độc quyền: Nhiều doanh nghiệp, sản phẩm khác biệt.
+- Porter: 5 lực lượng cạnh tranh gồm đối thủ hiện tại, đối thủ tiềm ẩn, sản phẩm thay thế, nhà cung ứng và khách hàng.
+
+II. Nghiên cứu đối thủ
+\- Xác định chiến lược, mục tiêu, điểm mạnh, điểm yếu và phản ứng của đối thủ.
+
+III. Lợi thế cạnh tranh và nguồn lực
+- Lợi thế chi phí: Sản xuất với chi phí thấp hơn.
+- Lợi thế khác biệt: Mang lại giá trị vượt trội.
+- Tài sản Marketing: Thương hiệu, quan hệ khách hàng, hệ thống phân phối...
+- Năng lực Marketing: Cảm nhận, thích nghi thị trường, đổi mới.
+
+### Chương 5. Thị trường và hành vi mua — Vì sao khách hàng mua?
+
+I. Người tiêu dùng cá nhân
+- Maslow: 5 cấp nhu cầu từ thấp đến cao: sinh lý, an toàn, xã hội, được tôn trọng, tự khẳng định.
+- Văn hóa: Tập quán, giá trị, tín ngưỡng.
+- Xã hội: Gia đình, nhóm tham khảo, giai tầng.
+- Cá nhân: Tuổi, nghề nghiệp, lối sống.
+- Tâm lý: Động cơ, nhận thức, niềm tin, thái độ.
+- Hộp đen ý thức: Quá trình xử lý kích thích và đưa ra quyết định mua.
+- Quá trình mua: Nhận biết nhu cầu → Tìm thông tin → Đánh giá → Mua → Sau mua.
+
+II. Khách hàng tổ chức
+- Doanh nghiệp, cơ quan mua hàng để phục vụ hoạt động.
+- Trung tâm mua: Những người tham gia quyết định mua.
+
+### Chương 6. Phân đoạn và lựa chọn thị trường — Bán cho ai?
+
+I. Phân đoạn thị trường
+- STP: Phân đoạn (S), chọn thị trường mục tiêu (T), định vị (P).
+- Địa lý: Khu vực sinh sống.
+- Nhân khẩu học: Tuổi, giới tính, thu nhập, nghề nghiệp.
+- Tâm lý: Lối sống, tính cách.
+- Hành vi: Mức sử dụng, lòng trung thành, lợi ích tìm kiếm.
+
+II. Lựa chọn thị trường mục tiêu
+- Tập trung một đoạn: Chọn một nhóm KH.
+- Chuyên môn hóa tuyển chọn: Chọn một số đoạn.
+- Chuyên môn hóa sản phẩm: Một loại sản phẩm cho nhiều nhóm KH.
+- Chuyên môn hóa thị trường: Nhiều sản phẩm cho một nhóm KH.
+- Bao phủ toàn bộ: Phục vụ mọi đoạn thị trường.
+
+### Chương 8A. Các chiến lược Marketing — Làm sao để nổi bật?
+
+I. Khác biệt hóa
+\- Tạo điểm khác biệt về sản phẩm, dịch vụ, nhân sự, hình ảnh, giá, phân phối.
+
+II. Định vị
+- Định vị: Tạo vị trí riêng trong tâm trí KH.
+- Tái định vị: Thay đổi hình ảnh định vị hiện tại.
+- Bản đồ định vị: So sánh vị trí các thương hiệu theo thuộc tính.
+
+III. Chiến lược theo vị thế cạnh tranh
+- Dẫn đầu: Bảo vệ và mở rộng thị phần.
+- Thách thức: Tấn công đối thủ.
+- Theo sau: Thích nghi, học hỏi doanh nghiệp lớn.
+- Nép góc: Tập trung vào thị trường nhỏ, chuyên biệt.
+
+### Chương 8B. Quản trị sản phẩm và thương hiệu (Product)
+
+1. Tổng quan sản phẩm
+- Cốt lõi: Lợi ích thực sự khách hàng cần.
+- Hiện thực: Tính năng, chất lượng, thiết kế, bao bì.
+- Bổ sung: Bảo hành, giao hàng, hỗ trợ.
+- Chu kỳ sống: Giới thiệu → Tăng trưởng → Bão hòa → Suy thoái.
+- Dịch vụ: Vô hình, không đồng nhất, không tách rời, không lưu trữ được.
+
+2. Quản trị sản phẩm
+\- Phát triển sản phẩm mới, bao bì, chất lượng, tính năng.
+
+3. Quản trị thương hiệu
+\- Tên gọi, biểu tượng, hình ảnh nhận diện và phân biệt sản phẩm.
+
+4. Kiểm soát chiến lược
+\- Theo dõi và đánh giá hiệu quả sản phẩm, thương hiệu.
+
+### Chương 9. Quản trị giá (Price)
+
+I. Khái quát: Giá là khoản tiền khách trả, nguồn thu của DN.
+
+II. Nhân tố ảnh hưởng: Chi phí, nhu cầu, đối thủ, mục tiêu DN.
+
+III. Xác định mức giá
+- Theo chi phí: Chi phí cộng lợi nhuận.
+- Theo cảm nhận: Giá khách hàng sẵn sàng trả.
+- Theo cạnh tranh: Dựa trên giá đối thủ.
+
+IV. Chiến lược giá
+- Hớt váng: Giá ban đầu cao.
+- Thâm nhập: Giá ban đầu thấp để chiếm thị phần.
+- Phân biệt giá: Giá khác nhau theo KH, thời điểm, số lượng...
+- Giá hai thành phần: Phí cố định + phí sử dụng.
+
+### Chương 12. Quản trị kênh phân phối (Place)
+
+I. Bản chất kênh
+\- Đưa sản phẩm từ nhà sản xuất đến khách hàng.
+
+II. Cấu trúc và quản lý kênh
+- Trung gian: Đại lý, nhà bán buôn, bán lẻ.
+- Chiều dài: Số cấp trung gian.
+- Chiều rộng: Số trung gian ở mỗi cấp.
+- Phân phối rộng rãi: Nhiều điểm bán.
+- Phân phối chọn lọc: Một số điểm bán phù hợp.
+- Phân phối độc quyền: Rất ít trung gian được chọn.
+- Quản lý, khuyến khích và đánh giá thành viên kênh.
+
+### Chương 13. Truyền thông Marketing tích hợp (Promotion)
+
+I. Quảng cáo và truyền thông
+- IMC: Phối hợp nhất quán các công cụ truyền thông.
+- Mã hóa: Chuyển ý tưởng thành thông điệp.
+- Giải mã: Người nhận hiểu thông điệp.
+- Nhiễu: Yếu tố làm sai lệch thông điệp.
+
+II. Các công cụ xúc tiến
+- Quảng cáo: Truyền thông trả phí, phi cá nhân.
+- PR: Xây dựng hình ảnh, quan hệ công chúng.
+- Xúc tiến bán: Khuyến mãi, giảm giá, kích thích mua ngắn hạn.
+- Bán hàng cá nhân: Nhân viên trực tiếp tư vấn, thuyết phục.
+- Marketing trực tiếp: Tiếp cận trực tiếp KH qua email, điện thoại...
+
+### Chương 14. Internet Marketing
+- Website, khách truy cập, quảng cáo trực tuyến.
+- Theo dõi hành vi và xác định KH mục tiêu trên Internet.
+
+### Chương 15. Tổ chức quản trị Marketing
+I. Hệ thống tổ chức
+\- Phân chia bộ phận theo chức năng, địa lý, sản phẩm, thị trường hoặc kết hợp.
+
+II. Marketing nội bộ
+- Coi nhân viên là khách hàng nội bộ.
+- Hiệp lực: Cả nhân viên và khách hàng đều hài lòng.
+- Ghét bỏ: Cả hai đều không hài lòng.
+- Bị ép buộc: KH hài lòng, nhân viên không hài lòng.
+- Phấn khích: Nhân viên hài lòng, KH không hài lòng.
+
+### Chương 16. Kiểm tra và đánh giá Marketing
+I. 4 nội dung kiểm tra
+- Kế hoạch năm: Có đạt mục tiêu không?
+- Khả năng sinh lời: Lãi, lỗ ở đâu?
+- Hiệu suất: Chi phí và nguồn lực sử dụng có hiệu quả không?
+- Chiến lược: Định hướng Marketing còn phù hợp không?
+
+II. Chỉ tiêu đánh giá
+- Thị phần: Tỷ lệ lượng bán của DN so với toàn thị trường.
+- Tài chính: Doanh thu, lợi nhuận, chi phí.
+- Thái độ KH: Nhận biết, yêu thích, hài lòng.
+- Hành vi KH: Số lần mua, giao dịch, mua lại.
+
+Cách nhớ nhanh nhất: Chương 1–4 hiểu Marketing và doanh nghiệp; chương 5–6 hiểu và chọn khách hàng; 
+chương 8A định vị; chương 8B–9–12–13 triển khai 4P; chương 14–16 tổ chức, thực hiện và đánh giá.
+
+QUẢN TRỊ MARKETING - LÝ THUYẾT VÀ TRẮC NGHIỆM
 DN: doanh nghiệp; KH: khách hàng; NTD: người tiêu dùng.
 Câu 1-100: bộ giáo trình; 101-150: bộ đề thi.
 Câu 101 và 113 trùng câu 46 và 92 nên đã gộp.
