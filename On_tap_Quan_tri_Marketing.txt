@@ -1,0 +1,1111 @@
+﻿QUẢN TRỊ MARKETING - LÝ THUYẾT VÀ TRẮC NGHIỆM
+DN: doanh nghiệp; KH: khách hàng; NTD: người tiêu dùng.
+Câu 1-100: bộ giáo trình; 101-150: bộ đề thi.
+Câu 101 và 113 trùng câu 46 và 92 nên đã gộp.
+Số chương theo tài liệu lý thuyết; GT = giáo trình.
+8A/8B: hai chương cùng số 8 trong tài liệu gốc.
+[Cần kiểm tra]/[Suy luận]: nguồn thiếu hoặc mâu thuẫn.
+
+CHƯƠNG 1. TỔNG QUAN VỀ QUẢN TRỊ MARKETING
+
+I. Khái quát chung về Marketing
+1. Khái niệm Marketing:
+- Marketing là tập hợp các hoạt động của doanh nghiệp nhằm thoả mãn
+  nhu cầu của thị trường mục tiêu thông qua trao đổi, giúp DN đạt được
+  mục tiêu tối đa hoá lợi nhuận.
+- Các hoạt động Marketing cơ bản: nghiên cứu, phát hiện, phân tích,
+  lựa chọn nhu cầu và mong muốn của KH → Thoả mãn nhu cầu và mong muốn
+  đó bằng các sản phẩm dịch vụ của DN.
+=> Marketing gắn liền với trao đổi hàng hoá, cạnh tranh, nhu cầu.
+2. Các khái niệm cơ bản trong Marketing:
+a. Trao đổi:
+- Trao đổi bình đẳng, tự do lựa chọn, tự do cạnh tranh, nền kinh tế
+  thị trường → Điều kiện cần để có Marketing.
+- Để tồn tại trao đổi: có 2 hoặc nhiều bên với mong muốn và nhu cầu
+  được thoả mãn...
+b. Nhu cầu:
+- Nhu cầu tự nhiên (Need): bản chất vốn có, tồn tại vĩnh viễn, không
+  tạo ra được → phát hiện để đáp ứng. Mỗi loại sản phẩm đều phải thoả
+  mãn ít nhất 1 nhu cầu tự nhiên.
+- Mong muốn (Want): nhu cầu tự nhiên gắn với văn hoá và cá tính, trải
+  nghiệm mỗi người → làm cho KH hướng nhu cầu tự nhiên vào sản
+  phẩm/dịch vụ của DN.
+- Nhu cầu có khả năng thanh toán (Demand): mong muốn được đảm bảo bằng
+  tiền; = khái niệm cầu trong kinh tế học → DN cần tập trung nỗ lực
+  vào những nhu cầu nhất định (KH mục tiêu)
+c. Thị trường - KH:
+- DN tập hợp thành ngành kinh doanh; KH tập hợp thành thị trường
+- Thị trường là tập hợp KH hiện tại và tiềm năng của DN/ ngành kinh
+  doanh
+- Tập hợp KH với sức mua: quy mô thị trường
+→ tạo nên, phát triển và duy trì tập hợp KH
+d. Hệ thống Marketing:
+- Cạnh tranh trên thị trường là cạnh tranh giữa các hệ thống Marketing
+  (DN, KH, người lao động, nhà cung cấp, nhà phân phối,...)
+e. Marketing Mix:
+- Product - Price - Place - Promotion
+
+TRẮC NGHIỆM
+Câu 4. Nhu cầu có khả năng thanh toán là một tập hợp người tiêu dùng
+  có các điều kiện nào?
+ĐA: Có nhu cầu, ước muốn về sản phẩm, có sức mua và có khả năng tiếp
+    cận với sản phẩm của người cung ứng
+Câu 5. Theo các khái niệm marketing, hai nhóm hoạt động cơ bản của
+  marketing là gì?
+ĐA: (1) Nghiên cứu, phát hiện, phân tích, đánh giá, lựa chọn nhu cầu
+    và mong muốn của khách hàng và các đối tác liên quan; (2) Thoả mãn
+    nhu cầu và mong muốn đó bằng sản phẩm/dịch vụ và các công cụ
+    marketing trong hỗn hợp marketing (marketing mix) của doanh nghiệp
+Câu 6. Marketing không thể tồn tại được nếu thiếu:
+ĐA: Một nền kinh tế được định hướng thị trường.
+Câu 7. Hãy lựa chọn đáp án đúng để điền vào chỗ trống: Bạn có cảm giác
+  căng thẳng và mua vé đi xem hòa nhạc. Bạn đang có....về buổi hòa
+  nhạc đó?
+ĐA: Nhu cầu có khả năng thanh toán
+Câu 15. Mong muốn trở thành nhu cầu có khả năng thanh toán khi có:
+ĐA: Năng lực mua sắm.
+Câu 19. Thị trường của một doanh nghiệp hoặc một ngành kinh doanh theo
+  quan điểm marketing là gì?
+ĐA: Là tập hợp khách hàng hiện tại và tiềm năng của doanh nghiệp hoặc
+    ngành kinh doanh, những người có mong muốn, có khả năng mua và có
+    điều kiện thực hiện hành vi mua sản phẩm của họ.
+Câu 20. 4P của Marketing Mix nhằm đáp ứng 4C của người tiêu dùng, 4C
+  bao gồm những yếu tố nào dưới đây?
+ĐA: Giải pháp cho khách hàng, Chi phí đối với khách hàng, Sự tiện lợi
+    cho khách hàng, Truyền thông tới khách hàng
+Câu 21. Khi bạn có nhu cầu đi học nhằm bổ sung kiến thức và tích lũy
+  bằng cấp, bạn nghĩ ngay tới Trường Đại học Kinh tế Quốc dân nhưng lo
+  ngại việc đi học sẽ mất quá nhiều thời gian của bạn. Bạn đang quan
+  tâm tới điều gì?
+ĐA: Chi phí.
+Câu 27. Khi bạn dừng chân ăn sáng tại nhà hàng "Phở 24". Quyết định
+  của bạn thuộc nhóm khái niệm nào?
+ĐA: Nhu cầu có khả năng thanh toán
+Câu 29. Giá trị của một hàng hoá đối với khách hàng chính là tập hợp
+  tất cả các lợi ích mà người khách hàng nhận được khi họ mua và sử
+  dụng hàng hoá đó. Các lợi ích này có thể được tạo ra từ các yếu tố
+  nào?
+ĐA: Lợi ích từ đặc tính sử dụng của sản phẩm, hình ảnh thương hiệu và
+    uy tín của doanh nghiệp, hình ảnh của đội ngũ nhân viên.
+Câu 107. Nhóm khái niệm nào dưới đây được coi là chìa khóa để xây dựng
+  nền tảng cho phát triển và quản lý mối quan hệ với khách hàng?
+ĐA: Giá trị, chi phí và sự thỏa mãn
+Câu 137. Đáp án nào dưới đây KHÔNG thuộc nhóm 5 lợi ích kinh tế mà
+  khách hàng theo đuổi?
+ĐA: Lợi ích về môi trường
+Câu 142. Bản chất của marketing trong một tổ chức là:
+ĐA: tất cả các hoạt động, cơ chế và quy trình tạo ra, truyền thông,
+    phân phối những thứ có giá trị cho người tiêu dùng, khách hàng,
+    đối tác và xã hội nói chung.
+Câu 148. "Giá trị của một sản phẩm đối với khách hàng" chính là tập
+  hợp tất cả lợi ích mà khách hàng nhận được khi họ mua và sử dụng sản
+  phẩm đó. Những lợi ích này có thể được tạo ra từ các yếu tố nào?
+ĐA: Lợi ích công dụng của sản phẩm, thương hiệu, dịch vụ và từ cách
+    thức đáp ứng nhu cầu khách hàng
+
+II. 5 quan điểm quản trị Marketing
+- Định hướng sản xuất: NTD ưa thích sản phẩm đa dạng, bán rộng rãi,
+  giá rẻ → tăng quy mô sản xuất và mở rộng phạm vi tiêu thụ
+- Định hướng công nghệ/Hoàn thiện sản phẩm: sản phẩm chất lượng cao,
+  nhiều công dụng và tính năng → Không ngừng cải tiến
+- Định hướng bán hàng: tập trung vào khâu tiêu thụ, tổ chức các hoạt
+  động khuyến mại,...
+- Marketing hiện đại: xác định đúng nhu cầu thị trường mục tiêu, đáp
+  ứng nhu cầu theo cách ưu thế hơn so với đối thủ cạnh tranh.
+- Marketing coi trọng lợi ích xã hội: kết hợp tốt 3 lực lượng là xã
+  hội, KH, DN → bảo vệ môi trường, tiết kiệm Tài nguyên.
+
+TRẮC NGHIỆM
+Câu 1. Green Marketing là một chủ đề mới đang được quan tâm trên thế
+  giới, một trong các mục tiêu quan trọng mà Green Marketing hướng tới
+  là gì?
+ĐA: Sự thay đổi thái độ của con người trong việc bảo vệ môi trường
+Câu 2. Hãy lựa chọn trật tự sắp xếp đúng nhất khi doanh nghiệp quản
+  trị marketing theo định hướng marketing hiện đại
+ĐA: (1) lựa chọn giá trị; (2) sáng tạo giá trị; (3) truyền thông giá
+    trị; (4) phân phối giá trị.
+Câu 9. Một số công ty du lịch Việt Nam chỉ tập trung nỗ lực vào hoạt
+  động thu hút khách hàng hơn là "níu chân" họ. Theo bạn họ áp dụng
+  quan điểm nào?
+ĐA: Tập trung vào bán hàng.
+Câu 14. Quan điểm định hướng sản xuất thường chỉ thành công trong tình
+  huống nào?
+ĐA: Nhu cầu lớn, có lợi thế theo quy mô.
+Câu 16. Trong các nhóm hàng hóa dưới đây, doanh nghiệp nên áp dụng
+  quan điểm bán hàng cho nhóm nào?
+ĐA: Bảo hiểm.
+Câu 28. Quan điểm nào cho rằng "Khách hàng phải là sự quan tâm chính
+  của tất cả mọi người cho dù công việc của bạn là giải quyết công
+  việc tài chính, thiết kế sản phẩm hay nhân sự..."
+ĐA: Marketing hiện đại.
+
+III. Quản trị Marketing
+- Là quá trình lập kế hoạch, tổ chức thực hiện, kiểm tra đánh giá các
+  hoạt động marketing nhằm hướng tới mục tiêu đã định
+- Quản trị Marketing dựa trên nguồn lực: đảm bảo cân bằng giữa định
+  hướng phục vụ KH và các nguồn lực của DN
+- Xu hướng công nghệ số và Marketing quan hệ.
+
+TRẮC NGHIỆM
+Câu 3. Trong 1 doanh nghiệp, giám đốc thương hiệu cần phụ trách những
+  nhiệm vụ chính gì?
+ĐA: Phân tích thông tin thị trường về thương hiệu, xây dựng và thực
+    hiện các chương trình truyền thông cho thương hiệu, xây dựng và tổ
+    chức thực hiện kế hoạch marketing cho thương hiệu
+Câu 8. Các doanh nghiệp chạy theo việc đáp ứng nhu cầu thị trường với
+  mọi phí tổn là phương thức quản trị marketing nào?
+ĐA: Marketing định hướng theo khách hàng.
+Câu 17. Đâu KHÔNG phải là nhiệm vụ trọng tâm của Giám đốc Marketing
+  (CMO)?
+ĐA: Xây dựng tầm nhìn của doanh nghiệp.
+Câu 18. Chất lượng tổng thể của sản phẩm tạo ra sự thỏa mãn cho khách
+  hàng và lợi nhuận cho doanh nghiệp. Trong các đặc điểm sau, đâu
+  KHÔNG phải là đặc điểm của chất lượng tổng thể?
+ĐA: Chất lượng là kết quả nỗ lực của riêng bộ phận sản xuất trong
+    doanh nghiệp.
+Câu 24. Đâu KHÔNG phải là vai trò cụ thể của bộ phận marketing trong
+  quá trình cung ứng giá trị cho khách hàng?
+ĐA: Thực hiện bảo trì sản phẩm
+Câu 25. Các doanh nghiệp tập trung hoạt động marketing cho các sản
+  phẩm hiện tại và tìm mọi cách để thúc đẩy khách hàng mua là phương
+  thức quản trị marketing nào trong các phương án dưới đây?
+ĐA: Marketing đẩy sản phẩm.
+Câu 26. Nhu cầu của khách hàng trên thị trường ở mức vượt quá khả năng
+  cung ứng của doanh nghiệp, đó là:
+ĐA: Cầu quá mức.
+
+CHƯƠNG 2. PHÁT TRIỂN KẾ HOẠCH VÀ CHIẾN LƯỢC MARKETING
+
+I. Bản chất của việc lập kế hoạch
+- Là quá trình phát triển và duy trì sự ăn khớp giữa các mục tiêu, kỹ
+  năng và nguồn lực của DN với những cơ hội và thách thức trên thị
+  trường đầy biến động.
+- Dự đoán trước tương lai → định hướng hoạt động, đảm bảo sự phát
+  triển lâu dài.
+- Các cấp lập kế hoạch: lập kế hoạch chiến lược - lập kế hoạch cho
+  từng đơn vị kinh doanh - Lập kế hoạch các chức năng quản trị (sản
+  xuất, tài chính, nhân sự,...)
+
+TRẮC NGHIỆM
+Câu 12. Tìm định nghĩa đúng về "xây dựng chiến lược định hướng thị
+  trường"
+ĐA: Là quá trình phát triển và duy trì sự thích ứng mang tính chiến
+    lược giữa mục tiêu và khả năng của công ty với những cơ hội
+    marketing luôn thay đổi
+Câu 13. Ai chịu trách nhiệm "thiết kế" chiến lược của công ty?
+ĐA: Ban lãnh đạo công ty, giám đốc marketing và lãnh đạo các SBU đều
+    chịu trách nhiệm.
+Câu 126. Mệnh đề nào dưới đây thể hiện đúng định nghĩa về "xây dựng
+  chiến lược định hướng thị trường"?
+ĐA: Là quá trình phát triển và duy trì sự thích ứng chiến lược giữa
+    mục tiêu và khả năng với những cơ hội marketing luôn thay đổi [Cần
+    kiểm tra: nguồn tô A, nhưng B phù hợp định nghĩa ở câu 12.]
+
+II. Quy trình lập kế hoạch chiến lược
+- Đầu vào: thông tin về thị trường và môi trường marketing
+- Đầu ra: chiến lược kinh doanh tổng thể
+- Các bước: Xác định sứ mệnh DN (lịch sử, năng lực khác biệt, môi
+  trường hoạt động) → xây dựng mục tiêu (có thể đo lường và cam kết
+  hoạt động) → Các định hướng chiến lược của DN (thâm nhập thị trường,
+  mở rộng và phát triển thị trường,...) → Xây dựng kế hoạch danh mục
+  đầu tư
+
+TRẮC NGHIỆM
+Câu 10. Theo ma trận BCG, những SBU có tốc độ tăng trưởng cao và doanh
+  nghiệp có thị phần lớn - đang dẫn đầu thị trường; doanh nghiệp cần
+  đầu tư nguồn lực để duy trì vị trí dẫn đầu thuộc nhóm đơn vị kinh
+  doanh nào?
+ĐA: Ngôi sao.
+Câu 11. Doanh nghiệp tăng trưởng bằng phát triển sản phẩm hoàn toàn
+  mới cho những khách hàng mới. Đó là chiến lược gì?
+ĐA: Đa dạng hoá kết hợp.
+Câu 22. Doanh nghiệp tăng trưởng bằng cách cải thiện vị thế cho sản
+  phẩm hiện tại của doanh nghiệp với các khách hàng hiện tại của nó.
+  Đó là chiến lược gì?
+ĐA: Thâm nhập thị trường.
+Câu 23. Đâu KHÔNG phải là đặc điểm của SBU?
+ĐA: Mỗi SBU được kế hoạch hóa lệ thuộc vào các đơn vị kinh doanh khác
+    của doanh nghiệp.
+Câu 30. Doanh nghiệp tăng trưởng bằng cách tìm kiếm khách hàng mới cho
+  các sản phẩm hiện tại của mình. Đó là chiến lược gì?
+ĐA: Phát triển thị trường.
+Câu 114. Nội dung nào sau đây đúng với tên gọi "Chiến lược đa dạng
+  hoá"?
+ĐA: Phát triển sản phẩm mới và mở mang thị trường mới
+Câu 138. Ma trận GE (General Electric) được sử dụng để đánh giá các
+  đơn vị kinh doanh của một công ty dựa trên:
+ĐA: Mức độ hấp dẫn của thị trường và sức mạnh cạnh tranh của doanh
+    nghiệp
+Câu 143. Chiến lược đòi hỏi doanh nghiệp phải phát triển các sản phẩm
+  mới cho các khách hàng mới, hàm chứa rất nhiều rủi ro, có tên là gì?
+ĐA: Đa dạng hóa
+
+III. Lập kế hoạch Marketing
+- Phân tích cơ hội Marketing: mô hình PEST (chính trị, kinh tế, xã
+  hội, công nghệ), 5 lực lượng cạnh tranh (KH, nhà cung ứng, đối thủ
+  tiềm ẩn, sản phẩm thay thế, đối thủ hiện tại), SWOT (điểm mạnh/yếu,
+  cơ hội, thách thức)
+- Phân đoạn và lựa chọn thị trường mục tiêu
+- Xác lập chiến lược Marketing
+- Hoạch định marketing mix và kế hoạch hành động
+- Phân tích tài chính
+- Dự báo kết quả
+- Kiểm tra và điều chỉnh
+
+TRẮC NGHIỆM
+Câu 115. Nhân tố nào sau đây KHÔNG gây cản trở đến việc thực hiện kế
+  hoạch marketing?
+ĐA: Khách hàng, nhân viên của doanh nghiệp, đối thủ cạnh tranh chia sẻ
+    thông tin với nhau
+
+BỔ SUNG: NGHIÊN CỨU VÀ THÔNG TIN MARKETING (GT CHƯƠNG 3)
+
+Câu hỏi ôn tập
+Câu 119. Thông tin từ việc phỏng vấn qua thư, điện thoại, phỏng vấn
+  nhóm... thuộc về nhóm dữ liệu nào sau đây?
+ĐA: Dữ liệu được thu thập tại hiện trường
+Câu 131. Phương pháp nghiên cứu marketing nào cho phép tìm hiểu nguyên
+  nhân vấn đề, cho phép điều khiển và nghiên cứu riêng từng nhân tố cụ
+  thể?
+ĐA: Thử nghiệm
+Câu 132. Những dữ liệu mà thu thập được từ những nguồn tin gốc nhằm
+  mục đích phục vụ cho quá trình nghiên cứu được gọi tên là?
+ĐA: Dữ liệu sơ cấp
+Câu 144. Doanh nghiệp KHÔNG cần trang bị yếu tố nào sau đây cho nhân
+  viên thu thập dữ liệu?
+ĐA: Kính bảo hộ
+
+CHƯƠNG 3. PHÂN TÍCH MÔI TRƯỜNG VÀ NGUỒN LỰC MARKETING CỦA DN (GT
+CHƯƠNG 4)
+
+I. Khái quát về môi trường Marketing
+- Các DN đều hoạt động trong 1 môi trường kinh doanh nhất định
+- Các quyết định bị chi phối bởi nhiều yếu tố trong môi trường kinh
+  doanh => nhiều yếu tố khó kiểm soát
+a. Khái niệm môi trường Marketing:
+- Là tổng hợp tất cả các yếu tố bên trong và bên ngoài DN, có ảnh
+  hưởng tích cực/tiêu cực, mạnh/yếu, trực tiếp/gián tiếp tới các hoạt
+  động Marketing của DN.
+- Nghiên cứu môi trường Marketing là tất yếu và thách thức với các nhà
+  quản trị Marketing → chủ động nhận diện, đánh giá sự tác động đến
+  việc ra quyết định marketing; thay đổi và điều chỉnh các quyết định
+  marketing phù hợp; nhận thức, biến đổi của môi trường Marketing là
+  xuất phát điểm của những quyết định quản trị marketing hiệu quả; đảm
+  bảo tính chuẩn mực của các quyết định dựa trên sự am hiểu môi trường
+  Marketing.
+→ DN cần có lực lượng chủ động nhận diện, phân tích và dự đoán những
+  yếu tố thuộc môi trường Marketing.
+b. Phân loại môi trường Marketing:
+- môi trường vĩ mô: 6 yếu tố
+- môi trường vi mô: 6 yếu tố
+- môi trường ngành và cạnh tranh: 12 yếu tố
+=> phân tích các tiêu chí đánh giá: phạm vi ảnh hưởng; xu hướng, mức
+  độ tác động; khả năng kiểm soát; khả năng điều chỉnh; giá trị của nỗ
+  lực marketing mà DN nghiên cứu.
+
+TRẮC NGHIỆM
+Câu 46. Phân tích môi trường bên trong doanh nghiệp có thể giúp chúng
+  ta phát hiện:
+ĐA: Điểm mạnh và điểm yếu của doanh nghiệp.
+Câu 50. Để khai thác được cơ hội và tránh được các nguy cơ các doanh
+  nghiệp cần phải làm gì?
+ĐA: Phân tích các yếu tố môi trường bên ngoài.
+
+II. Phân tích môi trường Marketing vĩ mô
+6 yếu tố → hình thành cơ hội & thách thức, ảnh hưởng đến khả năng tiếp
+  cận, xây dựng các mối quan hệ của DN (bao gồm cả các yếu tố ảnh
+  hưởng đến môi trường vi mô)
+a. Nhân khẩu học:
+- Tuổi tác, giới tính, nghề nghiệp, học vấn, dân số (quy mô, mật độ
+  dân số, nơi cư trú,...): là mối quan tâm chính của người làm
+  Marketing vì con người tạo nên thị trường
+- Nhân khẩu học thay đổi tức thị trường thay đổi
+- Xu hướng nhân khẩu học lớn nhất: Thay đổi cấu trúc tuổi
+→ cần quan tâm các yếu tố ảnh hưởng đến nhu cầu
+b. Kinh tế:
+- Tốc độ tăng trưởng/suy thoái, tỉ giá hối đoái,... bao gồm các yếu tố
+  tác động đến sức mua và cách chi tiêu của người tiêu dùng.
+- Marketing giá trị - khẩu hiệu cho những người làm Marketing (chất
+  lượng sản phẩm tốt với mức giá hợp lí)
+→ chú ý đến sự thay đổi nhu cầu, hành vi tiêu dùng
+c. Tự nhiên:
+- thời tiết, khí hậu, mức ô nhiễm, nguồn nguyên vật liệu thô,... các
+  yếu tố đầu vào cho người làm Marketing
+→ Nhận thức: xu hướng nguyên vật liệu khan hiếm, xu hướng ô nhiễm gia
+  tăng, xu hướng gia tăng chi phí can thiệp.
+d. Công nghệ:
+- nghiên cứu và phát triển, cải tiến, chi phí năng lượng, áp dụng kĩ
+  thuật, thay đổi công nghệ,...
+→ Marketing số, thế giới trực tuyến, di động,... có thể đem lại nhiều
+  cơ hội về thị trường mới cho người làm Marketing; bên cạnh đó có cả
+  những thách thức, đe doạ cho hoạt động Marketing của DN.
+e. Văn hoá:
+- Nền văn hoá -> nhánh văn hoá -> giá trị văn hoá thứ phát
+- Phong tục, tập quán, tín ngưỡng, ngôn ngữ, chuẩn mực, lối sống,...
+- Đặc trưng văn hóa: Nhân sinh - hệ thống - giá trị - chế định - khác
+  biệt - chuẩn mực - kế thừa & phát triển.
+→ Marketing cần tính đến yêu cầu riêng của các nhánh văn hóa và đưa ra
+  biện pháp thích ứng.
+f. Chính trị, pháp luật:
+
+TRẮC NGHIỆM
+Câu 38. Khi so sánh số lượng quần áo mùa đông bán ra giữa 2 thành phố
+  Hà Nội và Hồ Chí Minh thì thấy rằng: Số lượng quần áo rét bán ra ở
+  Hà Nội nhiều hơn, điều này cho thấy sự ảnh hưởng của môi trường nào
+  tới lượng quần áo mùa đông bán ra?
+ĐA: Môi trường tự nhiên.
+Câu 43. Trong các yếu tố được liệt kê dưới đây, yếu tố nào không thuộc
+  môi trường văn hóa?
+ĐA: Quan điểm, phong cách sống
+
+III. Phân tích môi trường Marketing vi mô
+- Bao gồm các yếu tố, lực lượng ảnh hưởng trực tiếp đến quyết định
+  marketing của DN trong một ngành; cũng ảnh hưởng đến sự biến đổi nhu
+  cầu về sản phẩm/dịch vụ của ngành.
+- Vi mô là các yếu tố bị vĩ mô chi phối
+- KH, DN, Đối thủ cạnh tranh, nhà cung ứng, trung gian marketing, công
+  chúng.
+a. Doanh nghiệp:
+- Lãnh đạo (tư duy chiến lược, quản lý điều hành), nhân sự, nguồn lực,
+  thương hiệu, hệ thống thông tin,...
+→ Người làm Marketing phải làm việc hài hoà với các phòng ban để xây
+  dựng mối quan hệ và (đoàn kết, đam mê, sáng tạo)
+→ Quyết định Marketing phải đúng định hướng của lãnh đạo; Marketing
+  nội bộ khuyến khích nhân viên sáng tạo, tận tâm với công việc.
+
+CHƯƠNG 4. PHÂN TÍCH ĐỐI THỦ CẠNH TRANH (GT CHƯƠNG 4)
+
+I. Quan điểm Marketing về cạnh tranh
+- Cạnh tranh là tất yếu trong kinh doanh; là điều kiện thúc đẩy phát
+  triển; cạnh tranh khác tiêu diệt; là biện pháp mang lại nguồn lợi,
+  nguồn KH tốt hơn.
+→ Định nghĩa:...
+- Nhận diện đối thủ cạnh tranh khó: các DN tránh tình trạng thiếu bao
+  quát đối thủ cạnh tranh
++ Xác định đối thủ cạnh tranh từ ngành kinh doanh và thị trường (phân
+  bổ chi tiêu của KH)
++ Xác định đối thủ cạnh tranh là tất cả các DN cung ứng cùng sản
+  phẩm/dịch vụ
++ Đối thủ cạnh tranh bao gồm tất cả các DN cạnh tranh trong cùng mức
+  chi tiêu với KH
+→Lợi thế cạnh tranh: lợi thế vượt trội so với đối thủ cạnh tranh, đạt
+  được nhờ việc đem lại giá trị thoả mãn cao hơn cho KH.
+
+TRẮC NGHIỆM
+Câu 31. Hãy xác định kiểu cơ cấu ngành cho trường hợp: chỉ có một công
+  ty duy nhất kinh doanh trên thị trường
+ĐA: Độc quyền tự nhiên.
+Câu 35. Hãy xác định kiểu cơ cấu ngành cho trường hợp: doanh nghiệp
+  phải đối mặt với nhiều đối thủ cạnh tranh, nhưng lại có đủ khả năng
+  ảnh hưởng đến thị trường và chi phối về giá cả của họ.
+ĐA: Cạnh tranh có độc quyền.
+Câu 39. Hãy xác định kiểu cơ cấu ngành cho trường hợp: chỉ có vài công
+  ty cung ứng một loại sản phẩm hay một chủng loại sản phẩm.:
+ĐA: Độc quyền nhóm.
+Câu 48. Trong mô hình năm lực lượng cạnh tranh của Michael Porter, để
+  đánh giá mức độ hấp dẫn dài hạn của một hoặc 1 đoạn thị trường không
+  có yếu tố nào sau đây?
+ĐA: Các sản phẩm bổ sung.
+Câu 49. Câu nào sau đây là sai:
+ĐA: Khi rào cản rút lui khỏi ngành là cao, các doanh nghiệp không thể
+    ở lại trong ngành.
+Câu 52. Hãy xác định kiểu cơ cấu ngành cho trường hợp: các doanh
+  nghiệp trong ngành có quyền định giá cao.
+ĐA: Độc quyền định giá cao.
+Câu 54. Hãy xác định kiểu cơ cấu ngành cho trường hợp: doanh nghiệp
+  cung ứng những sản phẩm có sự khác nhau từng phần
+ĐA: Nhóm độc quyền có khác biệt.
+Câu 59. Trong môi trường ngành, sự thay đổi của môi trường sẽ không
+  ảnh hưởng đến những yếu tố/ đối tượng nào?
+ĐA: Ảnh hưởng tới tất cả các doanh nghiệp trong nền kinh tế quốc dân
+
+II. Nghiên cứu đối thủ cạnh tranh
+- Quá trình nhận diện đối thủ chính: đánh giá mục tiêu, chiến lược,
+  điểm mạnh/yếu và kiểu phản ứng của họ. Sau đó lựa chọn đối thủ cạnh
+  tranh cần tấn công hoặc né tránh.
+- Sau khi xác định đối thủ cạnh tranh chính, cần đặt ra câu hỏi: 5 câu
+  hỏi
++ Mục tiêu của đối thủ cạnh tranh là gì?
++ Mỗi đối thủ cạnh tranh đang tìm kiếm điều gì?
++ Chiến lược của từng đối thủ cạnh tranh là gì?
++ Điểm mạnh/ yếu của họ?
++ Phản ứng của đối thủ cạnh tranh với hoạt động của DN?
+- Chiến lược Marketing cạnh tranh: giúp củng cố vị thế mạnh mẽ của DN
+  so với đối thủ và đem lại cho họ lợi thế cạnh tranh tốt nhất có thể.
+- Quy trình nghiên cứu đối thủ cạnh tranh: nhận dạng chiến lược → xác
+  định mục tiêu đối thủ cạnh tranh → nhận dạng điểm mạnh, yếu đối thủ
+  cạnh tranh → đánh giá phản ứng đối thủ cạnh tranh => quản trị thông
+  tin về đối thủ cạnh tranh
+- Chiến lược đối thủ cạnh tranh: chiến lược thâm nhập thị trường,
+  chiến lược phát triển thị trường, chiến lược đa dạng hoá thị trường,
+  chiến lược phát triển sản phẩm.
+
+TRẮC NGHIỆM
+Câu 121. Tuyên bố nào sau đây về nhiệm vụ của nhà quản trị marketing
+  trong đánh giá điểm mạnh và điểm yếu của đối thủ cạnh tranh KHÔNG
+  ĐÚNG?
+ĐA: Nhà quản trị chỉ cần dựa trên dữ liệu thứ cấp từ hệ thống thông
+    tin để đánh giá đối thủ cạnh tranh
+
+III. Xác định lợi thế cạnh tranh và nguồn lực
+- Lợi thế cạnh tranh: lợi thế quốc gia, lợi thế công ty, nguồn/năng
+  lực khác biệt (dẫn đầu sản phẩm (sản phẩm tốt nhất), quản lí tốt
+  nhất (chi phí thấp), giải pháp tốt nhất cho KH).
+
+TRẮC NGHIỆM
+Câu 32. Đâu KHÔNG phải là tài sản hỗ trợ bên trong của doanh nghiệp?
+ĐA: Khả năng chia sẻ công nghệ.
+Câu 33. Đâu KHÔNG phải là tài sản chuỗi cung ứng của doanh nghiệp?
+ĐA: Kinh nghiệm sản xuất.
+Câu 34. Trong danh mục nguồn lực của doanh nghiệp, nguồn lực không tạo
+  nên lợi thế cạnh tranh và cũng không quan trọng trong việc tạo nên
+  giá trị khách hàng; là nguồn lực không quan trọng trong hôm nay
+  nhưng có thể quan trọng trong tương lai là nguồn lực nào?
+ĐA: Người đang ngủ.
+Câu 36. Với quan điểm Marketing dựa vào nguồn lực của doanh nghiệp,
+  "nguồn lực" nào giúp doanh nghiệp duy trì được lợi thế cạnh tranh và
+  đem lại giá trị cho khách hàng?
+ĐA: Nguồn lực vương miện.
+Câu 37. Đâu KHÔNG phải là tài sản dựa trên sự liên kết của doanh
+  nghiệp?
+ĐA: Mạng lưới và mối quan hệ.
+Câu 47. Khả năng doanh nghiệp xác định và tận dụng các cơ hội thị
+  trường mới xuất hiện, phản hồi một cách khác biệt với những tác động
+  từ bên ngoài gọi là:
+ĐA: Khả năng thích nghi thị trường.
+Câu 51. Trong các chiến lược phát triển và khai thác nguồn lực, chiến
+  lược đa dạng hóa các cơ hội là:
+ĐA: Sử dụng nguồn lực mới để tiếp cận đối tượng khách hàng mới.
+Câu 53. Đâu KHÔNG phải là tài sản marketing dựa trên khách hàng của
+  doanh nghiệp?
+ĐA: Quan hệ đối tác.
+Câu 109. Các điều kiện để doanh nghiệp có lợi thế cạnh tranh dựa trên
+  chi phí sản xuất bao gồm:
+ĐA: Doanh nghiệp phải có quy mô sản xuất lớn và tận dụng được đường
+    kinh nghiệm (hoặc hưởng được lợi thế nhờ kinh nghiệm)
+Câu 112. Đâu là tài sản bổ trợ bên trong của doanh nghiệp? (nguồn đính
+  chính chữ KHÔNG)
+ĐA: Kinh nghiệm sản xuất
+Câu 118. Ở cấp độ cao nhất của nguồn lực marketing, năng lực phát
+  triển sản phẩm/dịch vụ mới thuộc về khả năng nào sau đây:
+ĐA: Khả năng đổi mới
+Câu 125. Trong các chiến lược phát triển và khai thác nguồn lực, chiến
+  lược đa dạng hóa các cơ hội được thực hiện dựa trên nguyên lý:
+ĐA: Sử dụng nguồn lực mới để tiếp cận đối tượng khách hàng mới
+
+CHƯƠNG 5. THỊ TRƯỜNG VÀ HÀNH VI MUA CỦA KHÁCH HÀNG
+
+I. Thị trường người tiêu dùng và hành vi mua
+1. Khái quát: Marketing đòi hỏi sự hiểu biết đầy đủ về KH → cần có cái
+  nhìn 360 độ về KH, về cuộc sống hàng ngày và những thay đổi xảy ra
+  trong cuộc sống của họ (cách nghĩ, yếu tố chi phối suy nghĩ, cảm
+  xúc, hành vi,...), cách thức tiêu dùng hay loại bỏ sản phẩm của họ.
+- Khái niệm NTD: là người mua sắm và tiêu dùng những sản phẩm/dịch vụ
+  nhằm thoả mãn nhu cầu cá nhân hay hộ gia đình hay một nhóm người
+  (những người cuối cùng sử dụng sản phẩm/dịch vụ)
+- Thị trường NTD = NTD hiện có + NTD tiềm ẩn
+- Đặc trưng thị trường NTD: Cá nhân tự lựa chọn, lựa chọn theo ý thích
++ Quy mô lớn và thường xuyên gia tăng
++ Nhu cầu, mong muốn đa dạng
++ Nhu cầu mong muốn không ngừng thay đổi (theo thời gian, theo tuổi,
+  theo nhóm đặc thù, theo hoàn cảnh, theo địa vị xã hội,...)
++ Quyết định mang tính cá nhân
+- Hành vi mua của người tiêu dùng: là toàn bộ hành động NTD bộc lộ ra,
+  liên quan đến quá trình nhận thức, đánh giá thông tin, quyết định
+  mua và phản ứng sau khi mua / cách thức mà NTD ra quyết định dựa
+  trên nguồn lực tài sản của mình (tiền bạc, thời gian, công sức,...)
+  nhằm thoả mãn nhu cầu.
++ Hộp đen ý thức NTD: mối quan hệ giữa 3 yếu tố: các kích thích (nhân
+  tố ngoài tầm kiểm soát và nhân tố chủ động); "hộp đen ý thức" (bộ
+  não NTD phụ thuộc vào 2 yếu tố: đặc tính NTD như văn hóa, xã hội, cá
+  nhân, tâm lý và quá trình ra quyết định mua) và những phản ứng đáp
+  lại các kích thích của người tiêu dùng (chọn sản phẩm, nhãn hiệu,
+  nhà cung cấp, nơi mua, lúc mua, số lượng).
+→ Giúp trả lời những câu hỏi KH mua gì, khi nào, ở đâu nhưng không
+  biết vì sao họ mua
++ Các nhân tố kích thích: các tác nhân, lực lượng bên trong và bên
+  ngoài có thể gây ảnh hưởng, tác động trực tiếp hay gián tiếp tới
+  hành vi NTD. Bao gồm 2 nhóm: Nhân tố kích thích thuộc Marketing (4P)
+  thuộc tầm kiểm soát của DN; Các nhân tố thuộc môi trường của NTD,
+  không thuộc kiểm soát của DN.
++ Hộp đen ý thức NTD: 2 phần: Đặc tính NTD (ảnh hưởng đến việc tiếp
+  nhận và phản ứng các kích thích); Quá trình ra quyết định của NTD
+  (quá trình thực hiện các hoạt động để thoả mãn nhu cầu và các yếu tố
+  tác động đến họ trong toàn bộ lộ trình đó).
++ Phản ứng đáp lại: là phản ứng của NTD sau khi bị tác động bởi các
+  nhân tố kích thích...với đặc tính của họ. Thể hiện qua hoạt động như
+  tìm kiếm thông tin,...
+2. Nhân tố ảnh hưởng đến hành vi mua của NTD:
+a. Văn hoá:
+b. Xã hội:
+- Giai tầng xã hội: những nhóm tương đối ổn định trong khuôn khổ xã
+  hội, được sắp xếp theo thứ bậc đẳng cấp; Quan điểm giá trị, lợi ích
+  và hành vi của các thành viên thuộc cùng một giai tầng là tương đối
+  giống nhau (thượng lưu, trung lưu, công nhân, hạ lưu)
+- Nhóm tham khảo - nhóm có ảnh hưởng trực tiếp hoặc gián tiếp đến thái
+  độ và hành vi của cá nhân:
++ Nhóm có ảnh hưởng trực tiếp: Nhóm tham khảo đầu tiên (cá nhân có mối
+  quan hệ qua lại ảnh hưởng lẫn nhau thường xuyên); Nhóm tham khảo thứ
+  hai (mối quan hệ của cá nhân với các thành viên trong nhóm là ít
+  thường xuyên, thường mang tính nghi thức).
++ Nhóm có ảnh hưởng gián tiếp: Nhóm ngưỡng mộ (cá nhân có mong muốn
+  được gia nhập); Nhóm tẩy chay (nhóm mà cá nhân không chấp nhận hành
+  vi, giá trị của nhóm đó)
+→ Ảnh hưởng của nhóm tham khảo mạnh yếu tuỳ thuộc vào: loại nhóm tham
+  khảo và mức độ tương tác...
+- Gia đình: quyết định mua của cá nhân luôn chịu ảnh hưởng của cá nhân
+  khác trong gia đình
+→ cần phải xác định xem ai là người mua và những người liên quan
++ Gia đình định hướng
++ Gia đình kết hôn: có tính bền chặt, mức độ tương tác lớn, ảnh hưởng
+  đến hành vi của nhau mạnh hơn.
+→ Phản ứng của người làm Marketing:
+c. Yếu tố cá nhân:
+- Lối sống, phong cách sống
+- Tuổi tác
+- Nghề nghiệp
+- Tình trạng kinh tế
+- Nhân cách và quan niệm về bản thân
+d. Nhân tố thuộc về tâm lý:
+- Động cơ: nhu cầu trở nên bức thiết đến mức con người phải hoạt động
+  để thoả mãn nó, là động lực thúc đẩy con người thực hiện một hành vi
+  nhất định
+- Nhận thức, tri giác & kinh nghiệm:
++ Nhận thức: khả năng tư duy của con người, quá trình qua đó cá nhân
+  lựa chọn, tổ chức và giải thích thông tin về thế giới xung quanh; là
+  trình độ của cá nhân về cuộc sống, sản phẩm hàng hóa
++ Kinh nghiệm
+- Niềm tin, thái độ
+3. Quá trình ra quyết định mua:
+- Quyết định mua là 1 phần của quá trình mua
+- Quá trình thông qua quyết định mua: Nhận biết nhu cầu -> Tìm kiếm
+  thông tin -> Đánh giá các phương án -> Quyết định mua/không mua ->
+  phản ứng sau khi mua.
+→ Nhận xét: quá trình mua bắt đầu từ trước khi ra quyết định và còn
+  tiếp diễn trong 1 khoảng thời gian dài...
++ Nhận biết nhu cầu: 2 tác nhân kích thích làm cho nhu cầu bộc lộ ra:
+  kích thích bên trong và kích thích bên ngoài
++ Tìm kiếm thông tin: Khi thôi thúc nhu cầu đủ mạnh, cá nhân sẽ tìm
+  kiếm thông tin liên quan để thoả mãn nhu cầu của mình → Kết quả: cá
+  nhân có được "bộ sưu tập nhãn hiệu". Các yếu tố ảnh hưởng đến cường
+  độ của việc tìm kiếm thông tin: Sức mạnh của sự thôi thúc; Khối
+  lượng thông tin mà người mua có sẵn ban đầu; Tình trạng tìm kiếm
+  thông tin bổ sung và mức độ hài lòng của NTD đối với những thông tin
+  tìm kiếm được. Các nguồn thông tin: Các quan hệ cá nhân; tin thương
+  mại (quảng cáo, người bán hàng, hội chợ,...)
++ Đánh giá phương án: NTD đánh giá các phương án có thể thay thế nhau
+  dựa trên các tiêu chí họ đưa ra → Kết quả: sự thay đổi trong bộ nhãn
+  hiệu ban đầu thành bộ nhãn hiệu quan tâm & bộ nhãn hiệu lựa chọn.
+
+TRẮC NGHIỆM
+Câu 44. Để thấu hiểu khách hàng Marketing cần nghiên cứu những vấn đề
+  nào được liệt kê dưới đây
+ĐA: Các nhân tố ảnh hưởng tới hành vi và đặc điểm hành vi mua của
+    khách hàng, quá trình ra quyết định mua và các thành viên tham gia
+    và quá trình ra quyết định mua.
+Câu 45. Những yếu tố nào được liệt kê dưới đây không thuộc nhóm yếu tố
+  xã hội?
+ĐA: Cá tính
+Câu 55. Bước nào được liệt kê dưới đây không phải là một giai đoạn
+  trong "Quá trình ra quyết định mua"?
+ĐA: Dùng thử
+Câu 56. Theo học thuyết Abraham Maslow nhu cầu của con người được sắp
+  xếp theo trình tự nào?
+ĐA: Nhu cầu sinh lý; nhu cầu an toàn; nhu cầu xã hội; nhu cầu được quý
+    trọng; nhu cầu tự khẳng định
+Câu 57. Ai là người KHÔNG có vai trò quyết định trong quá trình mua?
+ĐA: Người thu tiền
+Câu 58. Muốn biết được quan niệm của một cộng đồng người tiêu dùng về
+  các biểu tượng, màu sắc ưa thích; những vấn đề về cạnh tranh; về sự
+  thành đạt... trước hết, bạn cần phải nghiên cứu những yếu tố nào sau
+  đây?
+ĐA: Văn hóa
+Câu 103. Khoa học hành vi hướng tới việc trả lời câu hỏi như thế nào?
+ĐA: Tại sao người tiêu dùng lại chọn mua sản phẩm hay thương hiệu này
+    chứ không phải loại khác? [Cần kiểm tra: file đề thi tô đáp án 5W
+    và 1H; file giáo trình tô đáp án này.]
+Câu 104. Trong trường hợp nào dưới đây, việc mua có tính chất phức
+  tạp, người mua không biết và không đủ thông tin về sản phẩm?
+ĐA: Giải quyết vấn đề có tính chất chuyên sâu
+Câu 105. Thông thường, đâu là đặc điểm của sản phẩm mà người mua có
+  mức độ quan tâm cao?
+ĐA: Đắt giá. [Suy luận: đề có nhiều đáp án đúng; nguồn tô "Chi phí xử
+    lý sản phẩm sau tiêu dùng" và ghi "sai đề".]
+
+II. Thị trường tổ chức và hành vi mua của tổ chức
+1. Các thị trường tổ chức:
+- Cơ quan đoàn thể Nhà nước
+- Chính phủ
+- Tổ chức thương mại
+- Tổ chức DN sản xuất
+- Tổ chức quốc tế
+→ Khác biệt với thị trường cá nhân và hộ gia đình: hành vi mua; mua
+  không phải để sử dụng; sản phẩm mua có thể là đầu vào của quá trình
+  sản xuất khác
+2. Hành vi mua của tổ chức:
+- Quá trình ra quyết định mua phức tạp: xác định sản phẩm/dịch vụ cần
+  mua; tìm kiếm, đánh giá và lựa chọn giữa các nhà cung cấp
+- Thị trường DN hoạt động ở Hậu Trường
+- Cầu trên thị trường tổ chức phát sinh từ cầu thị trường NTD
+- Hành vi mua tổ chức liên quan đến nhiều người tham gia, với những nỗ
+  lực mang tính chuyên nghiệp.
+- Thị trường tổ chức đối mặt với quyết định phức tạp: lượng tiền lớn;
+  người mua và người bán phụ thuộc nhau; sự cộng tác giải quyết vấn đề
+  cho KH là quan trọng.
+- Quyết định mua có phạm vi rộng, liên quan đến nhiều công việc và
+  nhiều người ra quyết định (mua lặp lại không điều chỉnh, mua lần
+  đầu, mua giải pháp tổng thể)
+- Hoạt động mua của tổ chức gồm 2 phần: Trung tâm (tất cả các cá nhân
+  có vai trò trong quá trình ra quyết định mua) và quá trình ra quyết
+  định mua.
+3. Các yếu tố ảnh hưởng hành vi mua tổ chức:
+- Môi trường: nền kinh tế; điều kiện cung ứng; công nghệ; cạnh tranh,
+  văn hóa
+- Tổ chức: Mục tiêu, chiến lược, cấu trúc, hệ thống, thủ tục
+- Tác động giữa các cá nhân: người ảnh hưởng, chuyên gia, thẩm quyền,
+  động lực
+- Cá nhân: tuổi, trình độ, vị trí công việc, động cơ, tính cách, sở
+  thích, phong cách mua.
+4. Quá trình ra quyết định mua của tổ chức:
+- Nhận biết nhu cầu
+- Mô tả khái quát nhu cầu
+- Xác định đặc điểm sản phẩm/dịch vụ
+-....
+
+TRẮC NGHIỆM
+Câu 40. Khi xác định quyền lực (trách nhiệm) mua của cá nhân đến quyết
+  định mua của tổ chức trong nhiều trường hợp mua, trách nhiệm của cá
+  nhân KHÔNG phụ thuộc vào:
+ĐA: Giá thành của sản phẩm
+Câu 41. Hoạt động nào KHÔNG nằm trong quá trình mua của tổ chức?
+ĐA: Kiểm tra sản phẩm
+Câu 42. Các nhân tố tổ chức đặc biệt ban đầu ảnh hưởng đến quá trình
+  mua của tổ chức là gì?
+ĐA: Định hướng, quy mô và mức độ tập trung của tổ chức
+
+CHƯƠNG 6. PHÂN ĐOẠN THỊ TRƯỜNG VÀ LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU (GT
+CHƯƠNG 7)
+
+I. Quy trình và phương pháp phân đoạn thị trường
+1. Tầm quan trọng của phân đoạn & lựa chọn thị trường mục tiêu:
+- Thị trường tổng thể có số lượng KH lớn, nhu cầu và hành vi đa dạng,
+  cơ cấu phức tạp
+- DN luôn phải đối mặt với đối thủ cạnh tranh ở nhiều mức độ và cấp độ
+  khác nhau
+- Nguồn lực, thế mạnh của DN nào cũng có giới hạn
+2. Thực chất của phân đoạn và lựa chọn thị trường mục tiêu: Lộ trình
+  Marketing mục tiêu gồm 3 giai đoạn: Marketing đại trà (1950-1980);
+  Marketing đa dạng hoá sản phẩm; Marketing mục tiêu (trọng điểm).
+- Marketing mục tiêu trải qua 1 tiến trình 3 giai đoạn: phân đoạn thị
+  trường → lựa chọn thị trường mục tiêu
+→ định vị thị trường (STP).
+- S: Xác định căn cứ và tiến hành phân đoạn → Nhận dạng đặc điểm của
+  từng đoạn thị trường đã được xác định. (Tiêu thức phân đoạn đảm bảo:
+  đo lường được; quy mô đủ lớn; phân biệt được; có tính khả thi)
+→Càng lựa chọn nhiều tiêu thức → lựa chọn thị trường càng chính xác
+  nhưng quy mô thị trường bị thu hẹp. (4 nhóm tiêu thức phân đoạn: địa
+  lí, nhân khẩu học, tâm lý, hành vi)
+- T: Đánh giá mức hấp dẫn của từng đoạn thị trường. (3 tiêu chuẩn: quy
+  mô và sự tăng trưởng; mức hấp dẫn về cơ cấu thị trường; mục tiêu,
+  khả năng của DN)→ chọn thị trường mục tiêu.
+- P: Xây dựng khái niệm định vị, lựa chọn vị thế trên thị trường mục
+  tiêu → xây dựng chiến lược Marketing-mix phục vụ chiến lược định vị.
+- Các bước trong quá trình Marketing mục tiêu: 6 bước
+- Xác định vị thế hiện tại của DN: đánh giá tình hình kinh doanh hiện
+  tại của DN; làm rõ mục tiêu kinh doanh; đề xuất, phát triển chiến
+  lược marketing; hoạch định, phát triển marketing-mix.
+- Xác định KH mục tiêu hay thị trường sẽ phân đoạn
+- Phân đoạn thị trường
+- Lựa chọn thị trường mục tiêu
+- Xác định chiến lược Marketing theo đoạn thị trường
+- Thiết kế Marketing-mix
+
+TRẮC NGHIỆM
+Câu 60. Đâu KHÔNG phải là áp lực buộc doanh nghiệp phải tiến hành phân
+  đoạn thị trường và lựa chọn thị trường mục tiêu:
+ĐA: Dư thừa năng lực sản xuất
+Câu 61. Đâu không phải là tên bước trong quá trình marketing theo mục
+  tiêu:
+ĐA: Phân tích các đoạn thị trường mục tiêu
+Câu 62. Sự trung thành của khách hàng là một tiêu chí để phân đoạn thị
+  trường dựa trên cơ sở...
+ĐA: Hành vi
+Câu 63. Khi tiến hành phân đoạn thị trường theo tuổi tác, giới tính,
+  nghề nghiệp..., doanh nghiệp thường sử dụng nhóm tiêu thức nào?
+ĐA: Nhân khẩu học
+Câu 67. Các biến số: tuổi, giới tính, quy mô gia đình, tôn giáo...
+  marketing dùng để phân đoạn thị trường,... thuộc nhóm:
+ĐA: Nhân khẩu
+Câu 68. "Nghề nghiệp" là tiêu thức thuộc nhóm nhân khẩu học được doanh
+  nghiệp sử dụng khi tiến hành phân đoạn thị trường mục tiêu, hãy cho
+  biết lý do là gì?
+ĐA: Nghề nghiệp ảnh hưởng tới sức mua và nghề nghiệp khác nhau đòi hỏi
+    sản phẩm/ dịch vụ khác nhau để thực hiện các kỹ năng
+Câu 69. Việc phân đoạn để phát hiện các đoạn thị trường mới mà doanh
+  nghiệp có thể phát triển sản phẩm hay dịch vụ mới để chào bán là
+  cách phân đoạn thị trường cho nhóm đối tượng khách hàng nào?
+ĐA: Phân đoạn thị trường cho tổng thể khách hàng tiềm năng nói chung
+Câu 102. Đâu KHÔNG phải là một bước trong quá trình marketing theo mục
+  tiêu?
+ĐA: Phân tích kết quả kinh doanh của đối thủ cạnh tranh
+Câu 122. Với slogan "nhẹ êm mà đậm chất", Heineken Silver (Heineken
+  bạc) hướng đến đối tượng khách hàng mục tiêu là thế hệ thiên niên kỷ
+  (millennials), những người tìm kiếm sản phẩm bia dịu hơn để có thể
+  có nhiều thời gian trò chuyện với bạn bè, mà vẫn thể hiện được phẩm
+  chất của mình. Đâu là tiêu thức phân đoạn thị trường được Heineken
+  lựa chọn?
+ĐA: Hành vi
+Câu 134. Khi tiến hành phân đoạn thị trường theo tuổi tác, giới tính,
+  hay nghề nghiệp; doanh nghiệp đã sử dụng nhóm tiêu thức nào dưới
+  đây?
+ĐA: Nhân khẩu học
+Câu 139. Hãng Pampers phân chia thị trường như sau: em bé mới sinh
+  (0-5 tháng); em bé (6-12 tháng); em bé chập chững đi (12-23 tháng);
+  em bé mẫu giáo (24 tháng). Pampers đã lựa chọn theo tiêu thức phân
+  đoạn thị trường nào?
+ĐA: Nhân khẩu học
+
+II. Quy trình lựa chọn thị trường mục tiêu
+Câu 64. Hãy xác định phương án lựa chọn thị trường mục tiêu cho trường
+  hợp sau: doanh nghiệp chọn một số đoạn thị trường khác nhau về cả
+  sản phẩm và khách hàng
+ĐA: Chuyên môn hoá tuyển chọn
+Câu 65. Hãy xác định phương án lựa chọn thị trường mục tiêu cho trường
+  hợp sau: doanh nghiệp quyết định tập trung nỗ lực marketing vào một
+  đoạn thị trường mục tiêu duy nhất
+ĐA: Chọn một đoạn thị trường
+Câu 66. Đoạn thị trường nào là phương án không nên được lựa chọn trong
+  số các đáp án sau?
+ĐA: Đoạn thị trường lớn nhất và có tốc độ tăng trưởng cao nhất
+Câu 111. Yếu tố có ảnh hưởng lớn nhất đến thành công của doanh nghiệp
+  chuyên môn hóa thị trường là:
+ĐA: Lựa chọn được đoạn thị trường mục tiêu phù hợp và tập trung được
+    nguồn lực để khai thác thị trường mục tiêu đó
+
+CHƯƠNG 8A. CÁC CHIẾN LƯỢC MARKETING (GT CHƯƠNG 8)
+
+I. Chiến lược khác biệt hóa
+- Trên thị trường không hiếm những sản phẩm đồng nhất; Sản phẩm theo
+  quan điểm Marketing là tập hợp "vô hình & hữu hình". Mỗi chiến lược
+  thương hiệu đều có đặc điểm riêng của nó.
+- Bản chất:
++ Khác biệt hoá trong tâm trí KH & công chúng tiềm năng
++ Tư tưởng khác biệt hoá để bảo vệ
++ Tư tưởng khác biệt hoá để xây dựng
++ Khác biệt hoá chiến lược
++ Khác biệt hoá là trọng tâm
+- Vai trò:
++ Làm khác biệt sản phẩm/dịch vụ: độc đáo, chiếm giữ trong tâm trí KH
+- Các yếu tố tạo khác biệt:
++ Đặc tính sản phẩm
++ Nhân sự
++ Dịch vụ
++ Hình ảnh
++ Giá
++ Phân phối
+
+TRẮC NGHIỆM
+Câu 71. Yếu tố nào là yếu tố ít được sử dụng để khác biệt hoá cho sản
+  phẩm của doanh nghiệp?
+ĐA: Tạo sự khác biệt về quy trình sản xuất
+Câu 128. Tuyên bố nào sau đây là đúng?
+ĐA: Lợi thế khác biệt dựa trên chất lượng cảm nhận thường được sử dụng
+    khi sự khác biệt sản phẩm thực tế là không đáng kể
+Câu 150. Các yếu tố tạo nên sự khác biệt về dịch vụ bao gồm:
+ĐA: Tất cả các dịch vụ mà doanh nghiệp có thể cung cấp cho khách hàng
+    trước, trong và sau khi bán
+
+II. Định vị và chiến lược định vị
+1. Quan niệm về chiến lược định vị:
+- Xác định vị trí của thương hiệu, sản phẩm/dịch vụ trong tâm trí KH
+  mục tiêu (quan trọng, khác biệt, không thể thay thế, thấu hiểu, tiếp
+  cận dễ dàng); 1 hình ảnh rõ nét và có giá trị.
+- Xác định vị thế, chỗ đứng của thương hiệu trong tương quan cạnh
+  tranh.
+2. Hai kiểu chiến lược định vị:
+- Định vị cạnh tranh: cạnh tranh trực tiếp với các đối thủ hiện có
+- Định vị lấp chỗ trống:
+3. Yêu cầu định vị:
+- Hình ảnh đơn giản, ấn tượng, phù hợp với mong muốn
+- Thuộc tính nổi trội và khác biệt
+- Phù hợp với mong muốn
+- Thuận lợi khuếch trương
+- Bảo vệ được
+→Xây dựng trong nhận thức KH mục tiêu những giá trị cảm xúc.
+- Tránh: hình ảnh không rõ ràng, thiếu tin cậy, hình ảnh định vị quá
+  hẹp, thiếu nhất quán, khó bảo vệ.
+4. Quá trình định vị:
+- Phân đoạn và lựa chọn thị trường mục tiêu
+- Lập bản đồ định vị các thương hiệu cạnh tranh với các tiêu chí KH
+  quan tâm
+
+TRẮC NGHIỆM
+Câu 72. Tái định vị được thực hiện khi:
+ĐA: Hình ảnh định vị mờ nhạt và không hiệu quả so với đối thủ cạnh
+    tranh trực tiếp
+Câu 117. Các yếu tố khác biệt đều có thể dùng để định vị thương hiệu
+  trên thị trường, NGOẠI TRỪ?
+ĐA: Khả năng công nghệ của doanh nghiệp
+
+III. Chiến lược theo vị thế cạnh tranh (câu hỏi bổ sung)
+Câu 70. Tấn công các doanh nghiệp địa phương có quy mô nhỏ, nguồn lực
+  hạn chế và yếu hơn là chiến lược của doanh nghiệp có vị thế cạnh
+  tranh nào?
+ĐA: Doanh nghiệp thách thức
+Câu 129. Các yếu tố quan trọng để chiến lược của doanh nghiệp nép góc
+  thành công là:
+ĐA: Chọn đoạn thị trường phù hợp và tập trung được nguồn lực tập trung
+    phục vụ đoạn thị trường mục tiêu đó
+
+CHƯƠNG 8B. QUẢN TRỊ SẢN PHẨM VÀ THƯƠNG HIỆU (GT CHƯƠNG 9-10)
+
+1. Tổng quan sản phẩm
+- Sản phẩm được sinh ra bởi KH và để thoả mãn nhu cầu của họ.
+- Sản phẩm là tất cả những gì thoả mãn nhu cầu, mong muốn của KH; chào
+  bán được trên thị trường; thu hút sự chú ý mua sắm hay sử dụng, tiêu
+  dùng.
+- Các cấp độ cấu thành sản phẩm:
++ Cấp độ sản phẩm cốt lõi:
++ Cấp độ sản phẩm hiện thực
++ Cấp độ sản phẩm bổ sung
+- Các quyết định liên quan đến sản phẩm:
++ Marketing dịch vụ: tính vô hình (không nhìn, không nếm, không cảm
+  nhận trước khi mua), tính đa dạng (chất lượng dịch vụ khác biệt rõ
+  rệt tuỳ thuộc vào nhà cung cấp, thời điểm, địa điểm và phương thức
+  cung cấp dịch vụ), tính không tách rời (không tách rời khỏi nhà cung
+  cấp), tính không lưu trữ được (không thể lưu trữ để bán hay sử dụng
+  sau) → Chiến lược marketing cho dịch vụ (dùng Marketing để tự định
+  vị một cách vững chắc trên thị trường mục tiêu): Marketing nội bộ;
+  Marketing tương tác
+- Chu kỳ sống sản phẩm: khoảng thời gian kể từ khi sản phẩm được tung
+  vào thị trường đến khi buộc phải rút lui khỏi thị trường. 4 giai
+  đoạn (Giới thiệu, tăng trưởng, bão hoà, suy thoái).
+
+TRẮC NGHIỆM
+Câu 73. Chu kỳ sống của sản phẩm công nghệ cao có mấy giai đoạn?
+ĐA: 2 giai đoạn (tăng trưởng và suy giảm).
+Câu 74. Một số hãng mỹ phẩm nước ngoài mang các sản phẩm đã ở giai
+  đoạn suy thoái... (câu bị thiếu ở nguồn)
+ĐA: Dự kiến: tạo chu kỳ sống mới cho sản phẩm ở thị trường khác. [Cần
+    kiểm tra: câu gốc bị thiếu; đáp án gốc về quản trị đơn vị kinh
+    doanh, nhóm sản phẩm và lực lượng bán hàng không khớp câu hỏi.]
+Câu 127. Sản phẩm nào sau đây KHÔNG được phân loại theo thói quen và
+  hành vi mua?
+ĐA: Linh kiện điện tử (Phân loại theo mức độ hoàn thành của sản phẩm)
+
+2. Quản trị sản phẩm
+Câu 77. Các nhà Quản trị Marketing cần quyết định vấn đề gì về cung
+  cấp dịch vụ cho khách hàng?
+ĐA: Chất lượng dịch vụ, hình thức cung cấp dịch vụ, chi phí dịch vụ
+Câu 93. Khi đưa ra quyết định về bao gói sản phẩm, nhà quản trị cần
+  xem xét yếu tố:
+ĐA: Quy định của pháp luật liên quan đến bao gói
+Câu 110. Đáp án nào KHÔNG phải là chức năng cơ bản của giai đoạn đánh
+  giá ý tưởng sản phẩm mới?
+ĐA: Đánh giá về phát triển, sản xuất và các chi phí Marketing tương
+    lai, cùng với các đòi hỏi về vốn và nguồn nhân lực (cái này thuộc
+    bước phát triển sản phẩm mới)
+Câu 130. Hãy lựa chọn trật tự sắp xếp đúng nhất cho quy trình phát
+  triển sản phẩm mới?
+ĐA: (1) Tạo ý tưởng, (2) Kiểm tra ý tưởng, (3) Lập kế hoạch dự án, (4)
+    Phát triển sản phẩm, (5) Kiểm tra thị trường, (6) Thương mại hóa
+Câu 133. Sau khi đạt được những thành công to lớn với bia hồng
+  (Roseee), thương hiệu bia lừng danh Hoegaarden đã giới thiệu ra thị
+  trường bia vàng, bia đen và bia xanh. Các nhà quản trị Marketing của
+  Hoegaarden đã đưa ra quyết định liên quan đến yếu tố nào dưới đây?
+ĐA: Đặc tính phi chức năng
+Câu 147. Ý nào sau đây không phải là cách kiểm định thị trường để phát
+  hành sản phẩm mới? (nguồn thiếu phương án)
+ĐA: Ví dụ: khảo sát dữ liệu thứ cấp (không phải phương pháp kiểm định
+    trực tiếp). [Suy luận, thiếu lựa chọn gốc.] Các cách nguồn liệt
+    kê: bán hàng giả định, bán hàng thật sự, marketing giới hạn, công
+    bố toàn quốc.
+
+3. Quản trị thương hiệu
+Câu 116. Điền vào chỗ trống: ___________là tên gọi, thuật ngữ, biểu
+  tượng, hình vẽ, hay sự kết hợp giữa chúng để xác nhận và phân biệt
+  với hàng hóa cũng như dịch vụ của đối thủ cạnh tranh
+ĐA: Thương hiệu
+
+4. Kiểm soát chiến lược sản phẩm và thương hiệu
+
+CHƯƠNG 9. QUẢN TRỊ GIÁ (GT CHƯƠNG 11)
+
+I. Khái quát chung về giá
+- Theo quan điểm Marketing:
++ Với người mua: giá là 1 khoản chi phí xác định bằng tiền để sử dụng
+  sản phẩm/dịch vụ; thích mua rẻ là xu hướng có tính quy luật trong
+  ứng xử về giá của người mua.
++ Với người bán: giá là khoản thu nhập, biểu tượng của giá trị sản
+  phẩm/dịch vụ trong trao đổi
+→Giá là quan trọng nhưng không phải là yếu tố duy nhất ảnh hưởng quyết
+  định mua
+→Giá là biến số duy nhất trong marketing-mix phản ánh doanh thu
+→Xu hướng ứng xử: người bán - giá cao, người mua - giá thấp
+
+II. Các nhân tố chủ yếu ảnh hưởng đến giá
+
+III. Tiến trình xác định mức giá cơ bản
+Câu 92. Khi doanh nghiệp định giá dựa trên cảm nhận của khách hàng, cơ
+  sở của mức giá sẽ là:
+ĐA: Mức giá mà người mua sẵn sàng chi trả
+
+IV. Chiến lược giá
+- Chiến lược giá cho sản phẩm mới: chiến lược giá thâm nhập; Chiến
+  lược giá hớt váng sữa (mục tiêu giá dài hạn)
+- Chiến lược giá
+
+TRẮC NGHIỆM
+Câu 98. Phân biệt giá theo số lượng mua thường được áp dụng với:
+ĐA: Sản phẩm có chi phí sản xuất cao
+Câu 120. Câu lạc bộ bóng bàn Minh Cường yêu cầu các thành viên nộp
+  tiền sử dụng dịch vụ trước khi mùa cao điểm bắt đầu là quyết định về
+  giá có cân nhắc về:
+ĐA: Thời điểm thanh toán.
+Câu 123. Khi áp dụng giá phân biệt hai thành phần: phần cố định và
+  phần linh hoạt thì nên định giá theo phương án nào trong các phương
+  án dưới đây?
+ĐA: Phần cố định giá thấp
+
+CHƯƠNG 12. QUẢN TRỊ KÊNH PHÂN PHỐI
+
+I. Bản chất và tầm quan trọng của kênh phân phối
+- Là 1 trong những biến số quan trọng của marketing-mix để hiện thực
+  hoá chiến lược định vị.
+- Liên quan đến những quyết định mang tính dài hạn của DN
+- Ảnh hưởng mạnh đến các biến số khác trong Marketing-mix
+→ Kênh phân phối là tập hợp giữa DN và các cá nhân, tổ chức bên ngoài
+  DN để thực hiện các mục tiêu phân phối, tạo ra sản phẩm/dịch vụ ở
+  trạng thái sẵn sàng tiêu dùng.
+
+TRẮC NGHIỆM
+Câu 149. Đặc tính của môi trường kinh tế ảnh hưởng đến việc lựa chọn
+  kênh phân phối của doanh nghiệp như thế nào?
+ĐA: Sức mua của người tiêu dùng tăng thì có thể lựa chọn kênh phân
+    phối rộng hơn
+
+II. Cấu trúc, hành vi và tổ chức kênh phân phối
+1. Cấu trúc kênh phân phối:
+- Chiều dài
+- Bề rộng
+
+TRẮC NGHIỆM
+Câu 78. Mục đích của nhà quản trị kênh khi đánh giá các thành viên
+  kênh là:
+ĐA: Phát hiện và giúp đỡ các thành viên kênh để đạt hiệu quả kinh
+    doanh chung của toàn bộ kênh, ngăn chặn và điều chỉnh các hành vi
+    xung đột trong kênh, xác định căn cứ để lựa chọn sức mạnh điều
+    khiển kênh
+Câu 136. Nhà quản trị kênh của doanh nghiệp nên khuyến khích các thành
+  viên kênh như thế nào?
+ĐA: Cần tìm các công cụ khuyến khích đảm bảo sự hợp tác của thành viên
+    kênh ngày càng mạnh mẽ giúp doanh nghiệp đạt được mục tiêu phân
+    phối
+
+CHƯƠNG 13. QUẢN TRỊ TRUYỀN THÔNG MARKETING TÍCH HỢP (IMC)
+
+I. Quảng cáo và quá trình truyền thông
+Câu 95. Các tính năng của sản phẩm được in trên bao bì sản phẩm được
+  coi là hoạt động truyền thông nào sau đây?
+ĐA: Quảng cáo sản phẩm
+Câu 99. Điều gì làm cho truyền thông Marketing khó thành công nhất?
+ĐA: Người nhận tin không giải mã được
+Câu 135. Công cụ truyền thông nào có mục đích thông tin, thuyết phục
+  và nhắc nhở khách hàng về sự tồn tại của sản phẩm?
+ĐA: Quảng cáo
+Câu 140. Quảng cáo trên truyền hình có thuận lợi gì?
+ĐA: Thu hút các giác quan và đông khán giả
+Câu 146. Phương án nào không phải là một trong những đặc trưng cơ bản
+  của quá trình truyền thông marketing?
+ĐA: Quá trình truyền thông marketing được xây dựng và tiến hành bởi
+    chủ thể truyền thông
+
+II. Xúc tiến bán và bán hàng cá nhân
+Câu 76. Trong giai đoạn suy thoái của chu kỳ sống sản phẩm, hoạt động
+  truyền thông nào thường được áp dụng mạnh mẽ?
+ĐA: Xúc tiến bán
+Câu 89. Trong các hoạt động xúc tiến hỗn hợp, hoạt động nào tạo dựng
+  được mối quan hệ tốt với KH?
+ĐA: Bán hàng cá nhân
+Câu 90. Trong thị trường tư liệu sản xuất, công cụ xúc tiến hỗn hợp
+  nào giúp DN tiếp xúc với KH đạt hiệu quả cao nhất?
+ĐA: Bán hàng cá nhân
+
+BỔ SUNG: INTERNET MARKETING (GT CHƯƠNG 14)
+
+Câu hỏi ôn tập
+Câu 124. Đâu KHÔNG phải là công việc trọng yếu của internet marketing?
+ĐA: Bảo mật riêng tư
+Câu 145. Đâu là nhân tố chính làm chậm thời gian truy cập vào website
+  của doanh nghiệp?
+ĐA: Các chương trình đồ hoạ, java, âm nhạc
+
+BỔ SUNG: TỔ CHỨC QUẢN TRỊ MARKETING (GT CHƯƠNG 15)
+
+I. Hệ thống tổ chức quản trị Marketing
+Câu 83. Hệ thống tổ chức Quản trị Marketing có mấy hình thức phổ biến?
+ĐA: 5
+Câu 88. Bộ phận quản trị phân phối và bán hàng theo nguyên tắc tổ chức
+  quản trị theo khu vực địa lý có những cấp quản trị nào?
+ĐA: Toàn quốc, khu vực thị trường, tỉnh thành, quận huyện và các đại
+    lý bán hàng
+Câu 96. Với các DN lớn, chức năng quản trị Marketing được thực hiện
+  bởi phòng ban nào?
+ĐA: Phòng Marketing, phòng Kinh doanh, phòng Truyền thông
+
+II. Marketing nội bộ
+Câu 75. Đối tượng marketing nội bộ hướng tới là ai?
+ĐA: Nhân viên của doanh nghiệp
+Câu 84. Mục đích của truyền thông Marketing nội bộ là:
+ĐA: Thông báo, thuyết phục và xử lý thái độ của các nhân sự chủ chốt
+    và nhân viên trong DN
+Câu 86. Trong mô hình Sự thỏa mãn của khách hàng bên ngoài và khách
+  hàng nội bộ nếu sự thỏa mãn của khách hàng bên ngoài cao và sự thỏa
+  mãn của khách hàng nội bộ thấp là biểu hiện của tình huống nào?
+ĐA: Bị ép buộc
+Câu 94. Trong mô hình Sự thỏa mãn của khách hàng bên ngoài và khách
+  hàng nội bộ nếu sự thỏa mãn của khách hàng bên ngoài thấp và sự thỏa
+  mãn của khách hàng nội bộ thấp là biểu hiện của tình huống nào?
+ĐA: Ghét bỏ
+Câu 106. Khi sự thỏa mãn của khách hàng bên ngoài cao và sự thỏa mãn
+  của khách hàng nội bộ cao là biểu hiện của tình huống nào trong mô
+  hình Sự thỏa mãn của khách hàng bên ngoài và khách hàng nội bộ?
+ĐA: Hiệp lực
+
+BỔ SUNG: KIỂM TRA VÀ ĐÁNH GIÁ MARKETING (GT CHƯƠNG 16)
+
+I. Vai trò, nội dung và phương pháp kiểm tra
+Câu 80. Xác định phương pháp không được sử dụng trong kiểm tra và đánh
+  giá kế hoạch năm:
+ĐA: Sử dụng các công cụ đo lường hiệu quả Marketing
+Câu 85. Có bao nhiêu nội dung kiểm tra và đánh giá marketing?
+ĐA: 4
+Câu 87. Phát biểu nào thể hiện đầy đủ đặc điểm của hoạt động kiểm tra,
+  đánh giá và điều khiển marketing?
+ĐA: Toàn diện, hệ thống, độc lập và định kỳ
+Câu 91. Xác định phương pháp không sử dụng trong kiểm tra và đánh giá
+  chiến lược marketing trong các phương pháp dưới đây:
+ĐA: Khả năng sinh lời theo sản phẩm
+Câu 97. Xác định phương pháp không sử dụng trong kiểm tra và đánh giá
+  khả năng sinh lời trong các phương pháp dưới đây:
+ĐA: Sử dụng các công cụ đo lường hiệu quả Marketing
+Câu 100. Người quản trị marketing chịu trách nhiệm chính với hình thức
+  kiểm tra, đánh giá nào dưới đây?
+ĐA: Kiểm tra và đánh giá khả năng sinh lời
+Câu 141. Theo lý thuyết, có bao nhiêu nội dung kiểm tra và đánh giá
+  marketing?
+ĐA: 4
+
+II. Hệ thống chỉ tiêu đánh giá
+Câu 79. Chỉ tiêu nào dưới đây không đánh giá hiệu quả hoạt động
+  marketing của DN?
+ĐA: Các chỉ tiêu đánh giá năng lực của đối thủ cạnh tranh
+Câu 81. Tìm phương án đúng cho việc xác định thị phần thực tế
+ĐA: Tỷ lệ phần trăm giữa lượng bán của DN so với tổng lượng bán sản
+    phẩm của cả thị trường
+Câu 82. Chỉ tiêu nào dưới đây không là chỉ tiêu để đánh giá thái độ
+  của khách hàng?
+ĐA: Số lần giao dịch của 1 khách hàng
+Câu 108. Các chỉ tiêu đo lường chi phí bán hàng và dịch vụ thuộc nhóm
+  chỉ tiêu nào sau đây:
+ĐA: Chỉ tiêu đánh giá hoạt động marketing dựa trên kết quả tài chính
